@@ -125,7 +125,7 @@ export default function StageA_Welcome({
                   src="./assets/images/welcome-p3-modf.jpg"
                   alt="Cloze, Editing and Language Application adventure with Singapore landmarks, detective magnifying glass, and learning helper"
                   loading="eager"
-                  decoding="async"
+                  decoding="sync"
                   fetchPriority="high"
                   className="p3-welcome-hero-img"
                 />

@@ -172,8 +172,9 @@ export default function StageD_GuidedLessons({
                   <img
                     src={topic.imagePath}
                     alt={`${topic.title} at ${topic.placeName}`}
-                    loading="lazy"
-                    decoding="async"
+                    loading="eager"
+                    decoding="sync"
+                    fetchPriority={topic.num <= 6 ? 'high' : 'auto'}
                     style={{
                       display: 'block',
                       width: '100%',

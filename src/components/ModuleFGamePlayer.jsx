@@ -145,6 +145,9 @@ export default function ModuleFGamePlayer({
               <img
                 src={game.imagePath}
                 alt={`${game.title} in ${game.placeName}`}
+                loading="eager"
+                decoding="sync"
+                fetchPriority="high"
                 className="p3-game-hero-img"
               />
               <div

@@ -29,11 +29,16 @@ export default function App() {
   useEffect(() => {
     const urls = [
       './assets/images/welcome-p3-modf.jpg',
+      './assets/images/p3-exam-hero.png',
       ...SUBTOPICS.map((t) => t.imagePath),
     ].filter(Boolean);
     urls.forEach((src) => {
       const img = new Image();
+      img.decoding = 'async';
       img.src = src;
+      if (typeof img.decode === 'function') {
+        img.decode().catch(() => {});
+      }
     });
   }, []);
 

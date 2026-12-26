@@ -212,6 +212,9 @@ export default function StageH_Assessment({ muted, onFinishAssessment }) {
               <img
                 src="./assets/images/p3-exam-hero.png"
                 alt="AEIS Module F Exam paper and violet pencil"
+                loading="eager"
+                decoding="sync"
+                fetchPriority="high"
                 className="p3-exam-hero-img"
                 style={{
                   filter: 'drop-shadow(0 12px 18px rgba(42, 15, 99, 0.25))',
